@@ -1,6 +1,6 @@
 Welcome to the airbnb-clone wiki!
 
-# Common Patterns for middleware
+# Common Patterns For Middleware
 - checking if a user is allowed to edit a resource
 - checking if a resource exists 
 
